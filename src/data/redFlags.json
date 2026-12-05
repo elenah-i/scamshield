@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "flags": [
+    {
+      "id": "otp",
+      "title": "Asks for your OTP, PIN or password",
+      "explanation": "Banks and real companies never ask for these codes by message or call.",
+      "phrases": ["otp", "one time password", "verification code", "pin code", "atm pin", "cvv", "password", "code bata", "code bhej", "code share"]
+    },
+    {
+      "id": "urgency",
+      "title": "Creates urgency",
+      "explanation": "Scammers rush you so you do not stop and think.",
+      "phrases": ["urgent", "immediately", "within 24 hours", "last chance", "act now", "expires today", "will be blocked", "has been blocked", "suspended", "jaldi", "foran", "abhi rabta"]
+    },
+    {
+      "id": "prize",
+      "title": "Promises a prize or reward",
+      "explanation": "You cannot win a lucky draw that you never entered.",
+      "phrases": ["congratulations", "you have won", "winner", "prize", "lucky draw", "lottery", "reward", "cash prize", "mubarak ho", "inaam", "inam", "aap jeet"]
+    },
+    {
+      "id": "fee",
+      "title": "Asks you to pay a fee first",
+      "explanation": "Real prizes and real jobs never ask you to pay before you receive anything.",
+      "phrases": ["processing fee", "registration fee", "delivery charges", "advance payment", "token money", "pay first", "send money", "fees", "paise bhej", "raqam jama", "jama karwa"]
+    },
+    {
+      "id": "impersonation",
+      "title": "Pretends to be a bank or official office",
+      "explanation": "Call the official helpline printed on your card, or visit the official website yourself, to check.",
+      "phrases": ["your account", "atm card", "debit card", "kyc", "customer care", "head office", "verify your account", "update your details", "biometric", "bank manager"]
+    },
+    {
+      "id": "link",
+      "title": "Contains a link",
+      "explanation": "Do not open links from unknown senders. Check the link in ScamShield first.",
+      "phrases": ["click the link", "click here", "link par click", "open the link"]
+    }
+  ]
+}
